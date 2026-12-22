@@ -8,7 +8,7 @@
             linear-gradient(120deg, #024a5e 0%, #036580 45%, #0a8fa3 100%);
   --radius: 14px; --shadow: 0 1px 2px rgba(11,17,20,.05), 0 6px 20px rgba(3,101,128,.07);
   /* Couleurs des catégories de compétences */
-  --c-teal: #036580; --c-indigo: #4f46e5; --c-amber: #b45309; --c-green: #15803d; --c-violet: #9333ea; --c-orange: #ea580c;
+  --c-teal: #036580; --c-indigo: #4f46e5; --c-amber: #b45309; --c-green: #15803d; --c-violet: #9333ea; --c-orange: #ea580c; --c-pink: #be185d;
 }
 :root[data-theme="dark"] {
   color-scheme: dark;
@@ -18,7 +18,7 @@
   --banner: radial-gradient(900px 380px at 85% -20%, rgba(255,255,255,.08), transparent 60%),
             linear-gradient(120deg, #011f28 0%, #02404f 50%, #04657a 100%);
   --shadow: 0 1px 2px rgba(0,0,0,.3), 0 6px 20px rgba(0,0,0,.25);
-  --c-teal: #4fc3d9; --c-indigo: #9b9cfa; --c-amber: #f4b860; --c-green: #5ee08a; --c-violet: #c99bfb; --c-orange: #fb9a5b;
+  --c-teal: #4fc3d9; --c-indigo: #9b9cfa; --c-amber: #f4b860; --c-green: #5ee08a; --c-violet: #c99bfb; --c-orange: #fb9a5b; --c-pink: #f783b8;
 }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: 72px; }
@@ -100,7 +100,7 @@ h2 { font-size: 26px; line-height: 1.25; color: var(--ink); margin: 0 0 6px; let
 
 /* Couleurs par catégorie (Expérience et Compétences) */
 .c-teal { --c: var(--c-teal); } .c-indigo { --c: var(--c-indigo); } .c-amber { --c: var(--c-amber); }
-.c-green { --c: var(--c-green); } .c-violet { --c: var(--c-violet); } .c-orange { --c: var(--c-orange); }
+.c-green { --c: var(--c-green); } .c-violet { --c: var(--c-violet); } .c-orange { --c: var(--c-orange); } .c-pink { --c: var(--c-pink); }
 
 /* Expérience : un groupe coloré par domaine, accroche de chaque ligne en couleur */
 .xp { padding: 28px 30px; margin-top: 22px; }
