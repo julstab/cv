@@ -111,9 +111,12 @@
       </ul></div>
       <div class="grp c-orange"><h4><i></i>QA augmentée par l'IA</h4>
       <ul>
-        <li><b>Conception et mise en production d'agents IA</b> (Claude Agent SDK) intégrés à la chaîne CI/CD (Jenkins), qui analysent les résultats de tests de plusieurs produits.</li>
+        <li><b>Conception et mise en production d'agents IA</b> (Claude Agent SDK) intégrés à la chaîne CI/CD (Jenkins) : ils analysent les résultats de tests de plusieurs produits et distinguent régression, problème d'environnement et bug connu.</li>
         <li><b>Chaîne de correction assistée</b> : correctif proposé par l'IA, vérifié sur plusieurs systèmes, appliqué après validation humaine.</li>
-        <li><b>Skills et sous-agents Claude Code</b> : tests de non-régression, validation de versions, triage CI, tests multi-OS.</li>
+        <li><b>Génération de tests de non-régression</b> à partir des bugs corrigés : l'IA lit le ticket et écrit le test, qui est exécuté sur les machines de test puis relu avant d'être intégré.</li>
+        <li><b>Skills et sous-agents Claude Code</b> : validation de versions, triage des builds en échec, tests multi-OS, recherche dans Jira.</li>
+        <li><b>Fiabilité des analyses</b> : conclusions de l'IA recoupées avec les logs et les tickets, agents de triage en lecture seule, aucune modification sans accord humain.</li>
+        <li><b>Suivi de l'usage et des coûts</b> : consommation de l'API suivie, prompts revus et analyses optimisées pour limiter la dépense.</li>
       </ul></div>
     </article>
     <article class="card xp small">
