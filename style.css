@@ -178,7 +178,7 @@ h2 { font-size: 26px; line-height: 1.25; color: var(--ink); margin: 0 0 6px; let
 .foot .top svg { transition: transform .2s; }
 .foot .top:hover svg { transform: translateY(-3px); }
 
-/* Fondu entre les pages FR / EN et vers les rubriques du menu */
+/* Fondu entre les pages FR / EN */
 @media (prefers-reduced-motion: no-preference) {
   @view-transition { navigation: auto; }
   ::view-transition-old(root), ::view-transition-new(root) { animation-duration: .4s; }

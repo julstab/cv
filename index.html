@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Michroma&family=Noto+Sans:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=b17bbcc4">
+<link rel="stylesheet" href="style.css?v=51f40031">
 <script>try { var t = localStorage.getItem('cv-theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {} document.documentElement.classList.add('js');</script>
 </head>
 <body>
@@ -191,16 +191,6 @@ function setMenu(open) { nav.classList.toggle('open', open); burger.setAttribute
 burger.addEventListener('click', function () { setMenu(!nav.classList.contains('open')); });
 document.addEventListener('click', function (e) { if (!burger.contains(e.target)) setMenu(false); });
 document.addEventListener('keydown', function (e) { if (e.key === 'Escape') setMenu(false); });
-// Liens internes : fondu vers la rubrique (défilement doux si le navigateur ne gère pas les transitions)
-document.addEventListener('click', function (e) {
-  var link = e.target.closest('a[href^="#"]');
-  if (!link || !document.startViewTransition || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-  e.preventDefault();
-  document.startViewTransition(function () {
-    location.hash = link.hash;
-    document.querySelector(link.hash).scrollIntoView({ behavior: 'instant' });
-  });
-});
 // Badges de compétences : apparition en cascade quand la section arrive à l'écran
 document.querySelectorAll('.skill').forEach(function (card) {
   card.querySelectorAll('li').forEach(function (li, i) { li.style.setProperty('--i', i); });
