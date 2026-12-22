@@ -37,6 +37,8 @@ svg { flex: none; }
 .banner h1 { font: 400 32px/1.15 "Michroma", "Noto Sans", sans-serif; letter-spacing: .02em; margin: 0 0 6px; }
 .banner .role { font-size: 17.5px; font-weight: 600; margin: 0 0 3px; color: #fff; }
 .banner .sub { font-size: 14.5px; color: rgba(255,255,255,.85); margin: 0; }
+.banner .loc { display: flex; align-items: center; gap: 7px; font-size: 14.5px; color: #fff; margin: 3px 0 0; }
+.banner .loc svg { width: 17px; height: 17px; }
 .links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
 .links a { display: inline-flex; align-items: center; gap: 8px; color: #fff; font: inherit; font-size: 14px; font-weight: 600;
   padding: 7px 14px; border-radius: 999px; background: rgba(255,255,255,.14); border: 1px solid rgba(255,255,255,.28); cursor: pointer; }
@@ -202,7 +204,8 @@ h2 { font-size: 26px; line-height: 1.25; color: var(--ink); margin: 0 0 6px; let
   .banner img { width: 64px; height: 64px; border-width: 3px; grid-row: 1 / span 2; }
   .banner h1 { font-size: 19px; margin: 0 0 2px; align-self: end; }
   .banner .role { font-size: 13.5px; line-height: 1.35; margin: 0; align-self: start; }
-  .banner .sub { grid-column: 1 / -1; font-size: 12.5px; line-height: 1.45; margin-top: 8px; }
+  .banner .sub, .banner .loc { grid-column: 1 / -1; font-size: 12.5px; line-height: 1.45; }
+  .banner .sub { margin-top: 8px; } .banner .loc { margin-top: 2px; gap: 5px; } .banner .loc svg { width: 15px; height: 15px; }
   .banner .links { grid-column: 1 / -1; margin-top: 9px; }
   .links { gap: 8px; }
   .links a { font-size: 12.5px; padding: 4px 11px; gap: 6px; } .links svg { width: 14px; height: 14px; }
